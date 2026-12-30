@@ -1,11 +1,11 @@
-# G-Wallet
+# gWallet
 
 A hardware key that answers only to your hand: a round key with a screen, a turning ring and a fingerprint sensor, so that a payment or a sign-in needs a real person holding the device.
 
 **Idea and creator: Semen Klenov, Creative Producer.** First published: 24 December 2026.
 Project page: https://semenklenov.com/g-wallet/
 
-![G-Wallet](docs/images/cover.jpg)
+![gWallet](docs/images/cover.jpg)
 
 *Pictures are renders. No steel unit has been built.*
 
